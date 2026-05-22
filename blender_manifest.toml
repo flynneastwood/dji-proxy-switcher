@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "dji_proxy_switcher"
+version = "2.1.0"
+name = "DJI Proxy Switcher"
+tagline = "Replace LRF proxies with full-res MP4s instantly"
+maintainer = "Antoine Flynn <af93@protonmail.com>"
+type = "add-on"
+
+tags = ["Sequencer"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+copyright = ["2025 Antoine Flynn"]

@@ -6,6 +6,8 @@ name = "DJI Proxy Switcher"
 tagline = "Replace LRF proxies with full-res MP4s instantly"
 maintainer = "Antoine Flynn <af93@protonmail.com>"
 type = "add-on"
+website = "https://github.com/tonprofil/dji-proxy-switcher"
+support = "https://github.com/tonprofil/dji-proxy-switcher/issues"
 
 tags = ["Sequencer"]
 

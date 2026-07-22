@@ -1,3 +1,6 @@
+<img width="320" height="180" alt="lrfToMp4Switcher_Logo" src="https://github.com/user-attachments/assets/6b064ee3-280c-4ff8-9a0d-753bc63038be" />
+
+
 # DJI Proxy Switcher
 
 A Blender add-on for the **Video Sequence Editor (VSE)** — Blender's video editing workspace.

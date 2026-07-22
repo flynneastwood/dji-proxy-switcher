@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "dji_proxy_switcher"
-version = "2.1.0"
+version = "2.2.1"
 name = "DJI Proxy Switcher"
 tagline = "Replace LRF proxies with full-res MP4s instantly"
 maintainer = "Antoine Flynn <af93@protonmail.com>"
